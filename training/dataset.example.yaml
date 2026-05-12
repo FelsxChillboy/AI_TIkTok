@@ -1,0 +1,16 @@
+# Example YOLOv8 dataset config — copy to ``dataset.yaml`` and fix paths.
+path: ../dataset  # folder containing images/ and labels/
+train: images/train
+val: images/val
+
+names:
+  0: follow_button
+  1: following_button
+  2: username_area
+  3: sponsored
+  4: live_stream
+  5: ad
+  6: captcha
+  7: warning_dialog
+
+nc: 8
